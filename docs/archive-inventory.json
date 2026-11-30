@@ -1,0 +1,964 @@
+{
+  "status": "Inventory only; files not copied",
+  "folders": [
+    {
+      "folder": "History",
+      "files": [
+        {
+          "name": "CrosmaClient-0.6.4-full-source.zip",
+          "bytes": "34649473",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.4-source-update.zip",
+          "bytes": "591607",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.4-RELEASE-NOTES.md",
+          "bytes": "10221",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.6.3-full-source.zip",
+          "bytes": "34449565",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.3-source-update.zip",
+          "bytes": "1029659",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.3-RELEASE-NOTES.md",
+          "bytes": "8743",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.6.2-full-source.zip",
+          "bytes": "33616551",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.2-RELEASE-NOTES.md",
+          "bytes": "7569",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.6.2-source-update.zip",
+          "bytes": "474068",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.1-full-source.zip",
+          "bytes": "33345165",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.1-source-update.zip",
+          "bytes": "1077832",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.1-RELEASE-NOTES.md",
+          "bytes": "6770",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.6.0-full-source.zip",
+          "bytes": "32138142",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.0-source-update.zip",
+          "bytes": "159356",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.0-RELEASE-NOTES.md",
+          "bytes": "6631",
+          "type": "text/markdown"
+        },
+        {
+          "name": "Crosma-historical-source-dump.zip",
+          "bytes": "68893005",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.9-full-source.zip",
+          "bytes": "31998179",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.9-source-update.zip",
+          "bytes": "2941438",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.9-RELEASE-NOTES.md",
+          "bytes": "5940",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.5.8-full-source.zip",
+          "bytes": "31759719",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.8-source-update.zip",
+          "bytes": "86591",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.8-RELEASE-NOTES.md",
+          "bytes": "6087",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.5.7-full-source.zip",
+          "bytes": "31681742",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.7-RELEASE-NOTES.md",
+          "bytes": "5815",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.5.7-source-update.zip",
+          "bytes": "172759",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.6-full-source.zip",
+          "bytes": "31547943",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.6-RELEASE-NOTES.md",
+          "bytes": "6884",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.5.6-source-update.zip",
+          "bytes": "589079",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.5-full-source-final.zip",
+          "bytes": "31188866",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.5-source-update-final.zip",
+          "bytes": "626203",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.5-full-source.zip",
+          "bytes": "31188623",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.5-source-update.zip",
+          "bytes": "625956",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.5-RELEASE-NOTES.md",
+          "bytes": "5598",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.5.2-source.zip",
+          "bytes": "21461053",
+          "type": "application/zip"
+        },
+        {
+          "name": "Crosma-0.5.2-UI-RESTORATION-NOTES.md",
+          "bytes": "4880",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.5.1-source.zip",
+          "bytes": "19970830",
+          "type": "application/zip"
+        },
+        {
+          "name": "Crosma-0.5.1-STARTUP-REPAIR-NOTES.md",
+          "bytes": "4419",
+          "type": "text/markdown"
+        },
+        {
+          "name": "tombstone_00001795457577737585_0.2.0-icon__com.crosma.client.native.xcrash",
+          "bytes": "943189",
+          "type": "application/octet-stream"
+        },
+        {
+          "name": "Crosma-0.4.10-CRASH-FINDINGS.md",
+          "bytes": "3249",
+          "type": "text/markdown"
+        },
+        {
+          "name": "tombstone_00001795459236651437_0.4.10-internal__com.crosma.client.native.xcrash",
+          "bytes": "886012",
+          "type": "text/plain"
+        },
+        {
+          "name": "CrosmaClient-0.4.10-source.zip",
+          "bytes": "5292260",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.4.10-BUILD_NOTES.md",
+          "bytes": "10066",
+          "type": "text/markdown"
+        },
+        {
+          "name": "tombstone_00001795458360518682_0.4.9-internal__com.crosma.client.native.xcrash",
+          "bytes": "887108",
+          "type": "text/plain"
+        },
+        {
+          "name": "CrosmaClient-0.4.9-source.zip",
+          "bytes": "5274173",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.4.9-BUILD_NOTES.md",
+          "bytes": "7668",
+          "type": "text/markdown"
+        },
+        {
+          "name": "tombstone_00001795457577737585_0.2.0-icon__com.crosma.client.native.xcrash",
+          "bytes": "943189",
+          "type": "application/octet-stream"
+        },
+        {
+          "name": "CrosmaClient-0.4.8-internal-source.zip",
+          "bytes": "4754895",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.4.8-internal-REPAIR-HANDOFF.md",
+          "bytes": "10520",
+          "type": "text/markdown"
+        },
+        {
+          "name": "Crosma-historical-workspace-storage-backup.tar.gz",
+          "bytes": "84623045",
+          "type": "application/gzip"
+        },
+        {
+          "name": "Crosma-history-polished.tar.gz",
+          "bytes": "76591937",
+          "type": "application/gzip"
+        },
+        {
+          "name": "Crosma-history-startfix.tar.gz",
+          "bytes": "75163101",
+          "type": "application/gzip"
+        },
+        {
+          "name": "CrosmaClient-0.4.6-hostfix-source.zip",
+          "bytes": "45056755",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.4.6-hostfix-BUILD_NOTES.md",
+          "bytes": "6816",
+          "type": "text/markdown"
+        },
+        {
+          "name": "Crosma_Dump_Index_Current.md",
+          "bytes": "1343",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CROSMA_0.4.5_CRASH_TRIAGE_2026-11-23.md",
+          "bytes": "6504",
+          "type": "text/markdown"
+        },
+        {
+          "name": "tombstone_00001795435300846000_0.2.0-icon__com.crosma.client.java.xcrash",
+          "bytes": "89377",
+          "type": "application/octet-stream"
+        },
+        {
+          "name": "START-HERE-CROSMA-HANDOFF-0.4.5.md",
+          "bytes": "11083",
+          "type": "text/markdown"
+        },
+        {
+          "name": "Crosma-0.4.4-before-fix-JNI-error-user-screenshot.png",
+          "bytes": "181844",
+          "type": "image/png"
+        },
+        {
+          "name": "Crosma-approved-UI-preview.html",
+          "bytes": "826886",
+          "type": "text/html"
+        },
+        {
+          "name": "Crosma-independent-rebuild-development.zip",
+          "bytes": "640770",
+          "type": "application/zip"
+        },
+        {
+          "name": "LEVILAUNCHER_SOURCE_FINDINGS_2026-11-23.md",
+          "bytes": "6659",
+          "type": "text/markdown"
+        },
+        {
+          "name": "LICENCE_CHECK_REMOVAL_2026-11-23.md",
+          "bytes": "2910",
+          "type": "text/markdown"
+        },
+        {
+          "name": "LEVI_EXACT_CHAIN_2026-11-23.md",
+          "bytes": "4741",
+          "type": "text/markdown"
+        },
+        {
+          "name": "ECOSYSTEM_SURVEY_2026-11-22_licence.md",
+          "bytes": "5345",
+          "type": "text/markdown"
+        },
+        {
+          "name": "LICENCE_RESEARCH_2026-11-22_other_clients.md",
+          "bytes": "6265",
+          "type": "text/markdown"
+        }
+      ]
+    },
+    {
+      "folder": "Sources",
+      "files": [
+        {
+          "name": "CrosmaClient-0.9.3-ui-polish-source.zip",
+          "bytes": "117993",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.4-hud-glass-source.zip",
+          "bytes": "130431",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.5-hud-fixes-source.zip",
+          "bytes": "136265",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.6-media-player-source.zip",
+          "bytes": "146926",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.3-ui-polish-source.zip",
+          "bytes": "117993",
+          "type": "application/zip"
+        },
+        {
+          "name": "Motion blur",
+          "bytes": null,
+          "type": "application/vnd.google-apps.folder"
+        },
+        {
+          "name": "Sources for making things ",
+          "bytes": null,
+          "type": "application/vnd.google-apps.folder"
+        },
+        {
+          "name": "Latest sources ",
+          "bytes": null,
+          "type": "application/vnd.google-apps.folder"
+        },
+        {
+          "name": "CrosmaClient-0.5.0-source.zip",
+          "bytes": "18740796",
+          "type": "application/zip"
+        }
+      ]
+    },
+    {
+      "folder": "Extras",
+      "files": [
+        {
+          "name": "DiscordSocialSdk-1.11.24259.zip",
+          "bytes": "788636617",
+          "type": "application/zip"
+        }
+      ]
+    },
+    {
+      "folder": "Docs",
+      "files": [
+        {
+          "name": "CROSMA_0.5.0_HANDOFF.md",
+          "bytes": "10539",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CROSMA_0410_VERDICT.md",
+          "bytes": "9168",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CROSMA_HANDOFF_0.4.7.md",
+          "bytes": "7027",
+          "type": "text/markdown"
+        },
+        {
+          "name": "crosma-client-notes.md",
+          "bytes": "3434",
+          "type": "text/markdown"
+        },
+        {
+          "name": "Crosma_Rebuild_Project_Decisions.md",
+          "bytes": "3297",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CROSMA_FINDINGS_RESOURCE_TABLE.md",
+          "bytes": "6939",
+          "type": "text/markdown"
+        },
+        {
+          "name": "crosma-report-0.41.0.txt",
+          "bytes": "145688",
+          "type": "text/plain"
+        }
+      ]
+    },
+    {
+      "folder": "Builds",
+      "files": [
+        {
+          "name": "CrosmaClient-0.9.9-RELEASE-NOTES.md",
+          "bytes": "6765",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.9.9-source-update-from-0.9.8.zip",
+          "bytes": "542216",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.9-full-source.zip",
+          "bytes": "55779327",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.9.apk",
+          "bytes": "44998708",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.9.8-RELEASE-NOTES.md",
+          "bytes": "5942",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.9.8-source-update-from-0.9.7.zip",
+          "bytes": "483427",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.8-full-source.zip",
+          "bytes": "55658610",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.8.apk",
+          "bytes": "44965940",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.9.7.apk",
+          "bytes": "44960985",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.9.7-source-update-from-0.9.6.zip",
+          "bytes": "157455",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.7-RELEASE-NOTES.md",
+          "bytes": "3504",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.9.6-full-source.zip",
+          "bytes": "55493644",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.6.apk",
+          "bytes": "44977369",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.9.6-source-update-from-0.9.2.zip",
+          "bytes": "460107",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.6-RELEASE-NOTES.md",
+          "bytes": "5170",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.9.2-full-source.zip",
+          "bytes": "55666942",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.2.apk",
+          "bytes": "44944601",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.9.2-source-update.zip",
+          "bytes": "410165",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.2-RELEASE-NOTES.md",
+          "bytes": "4976",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.9.1-full-source.zip",
+          "bytes": "55536778",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.1.apk",
+          "bytes": "44936409",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.9.1-source-update.zip",
+          "bytes": "8913369",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.9.1-RELEASE-NOTES.md",
+          "bytes": "5329",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.7.2-full-source.zip",
+          "bytes": "50322512",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.7.2-keyboard-hud-fix.apk",
+          "bytes": "38116312",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.7.2-REPAIR-NOTES.md",
+          "bytes": "6896",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.7.1-full-source.zip",
+          "bytes": "45261749",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.7.1-launch-fix.apk",
+          "bytes": "38108120",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.7.1-source-update-from-0.7.0.zip",
+          "bytes": "4983446",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.7.1-REPAIR-NOTES.md",
+          "bytes": "4774",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.7.0-full-source.zip",
+          "bytes": "40282715",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.7.0.apk",
+          "bytes": "38108120",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.7.0-source-update-from-0.6.5.zip",
+          "bytes": "5550745",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.7.0-RELEASE-NOTES.md",
+          "bytes": "6083",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.6.9-full-source.zip",
+          "bytes": "36034822",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.9-native-settings-fix.apk",
+          "bytes": "38079359",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.6.9-source-update-from-0.6.8.zip",
+          "bytes": "361361",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.9-REPAIR-NOTES.md",
+          "bytes": "7168",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.6.8-full-source.zip",
+          "bytes": "35693351",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.8-fog-hud-test.apk",
+          "bytes": "38079359",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.6.8-source-update-from-0.6.7.zip",
+          "bytes": "604065",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.8-REPAIR-NOTES.md",
+          "bytes": "6815",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.6.7-full-source.zip",
+          "bytes": "35336839",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.7.apk",
+          "bytes": "38075263",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.6.7-source-update-from-0.6.5.zip",
+          "bytes": "594737",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.7-RELEASE-NOTES.md",
+          "bytes": "5425",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.6.5-full-source.zip",
+          "bytes": "34986551",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.5-native.apk",
+          "bytes": "38058695",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.6.5-release-notes.md",
+          "bytes": "7011",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.6.4-native.apk",
+          "bytes": "38046407",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.6.3-camera.apk",
+          "bytes": "38025927",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.6.2-hud.apk",
+          "bytes": "37997255",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.6.1-runtime.apk",
+          "bytes": "37984967",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.6.0-stats.apk",
+          "bytes": "37710397",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.5.9-cps.apk",
+          "bytes": "37706301",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.5.8-services.apk",
+          "bytes": "38885586",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.5.7-services.apk",
+          "bytes": "38885586",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.5.6-menu.apk",
+          "bytes": "38881490",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.5.5-modules-final.apk",
+          "bytes": "38861010",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.5.5-modules.apk",
+          "bytes": "38861010",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.5.4-full-source.zip",
+          "bytes": "30693869",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.4-native.apk",
+          "bytes": "38725840",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.5.4-REPAIR-NOTES.md",
+          "bytes": "5043",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.5.4-source-update.zip",
+          "bytes": "3529493",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.3-gxcore.apk",
+          "bytes": "38725840",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.5.3-full-source.zip",
+          "bytes": "28904052",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.3-source-update.zip",
+          "bytes": "7522557",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.3-REPAIR-NOTES.md",
+          "bytes": "4274",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.5.2-crosma-ui.apk",
+          "bytes": "35031077",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.5.1-startup.apk",
+          "bytes": "34670208",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "Crosma_0.5.0_store_patch.zip",
+          "bytes": "6750",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.5.0.apk",
+          "bytes": "32147656",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.4.10-internal.apk",
+          "bytes": "47877173",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.4.9-internal.apk",
+          "bytes": "47868981",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.4.8-internal.apk",
+          "bytes": "46869282",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.4.7.apk",
+          "bytes": "46951356",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.4.6-hostfix.apk",
+          "bytes": "46639906",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "CrosmaClient-0.4.5-source.zip",
+          "bytes": "45828535",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.4.5.apk",
+          "bytes": "46951356",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "Crosma-0.4.5-BUILD_NOTES.md",
+          "bytes": "5660",
+          "type": "text/markdown"
+        },
+        {
+          "name": "CrosmaClient-0.2.0-startupfix.apk",
+          "bytes": "27453640",
+          "type": "application/vnd.android.package-archive"
+        },
+        {
+          "name": "Crosma_Client_full_pack_0.63.0.zip",
+          "bytes": "3954847",
+          "type": "application/zip"
+        }
+      ]
+    },
+    {
+      "folder": "Ideas",
+      "files": []
+    },
+    {
+      "folder": "Sources/Motion blur",
+      "files": [
+        {
+          "name": "MotionBlur-source-v1.0.6.zip",
+          "bytes": "471400",
+          "type": "application/zip"
+        }
+      ]
+    },
+    {
+      "folder": "Sources/Sources for making things",
+      "files": [
+        {
+          "name": "CrosmaClient-0.6.8-item-hud-source-update.zip",
+          "bytes": "8444",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.7.0-auto-optimizer-source-update.zip",
+          "bytes": "30437",
+          "type": "application/zip"
+        },
+        {
+          "name": "BedrockTools-main.zip",
+          "bytes": "393570",
+          "type": "application/zip"
+        },
+        {
+          "name": "libChunkBaseUI_V1.5.6_Source.zip",
+          "bytes": "654518",
+          "type": "application/zip"
+        },
+        {
+          "name": "Custom-Buffers1.1.0src.zip",
+          "bytes": "30679",
+          "type": "application/zip"
+        },
+        {
+          "name": "libDoubledDoors_1.1.0_Source.zip",
+          "bytes": "1309511",
+          "type": "application/zip"
+        },
+        {
+          "name": "libBetterViewBobbing_1.1.0_source.zip",
+          "bytes": "9346",
+          "type": "application/zip"
+        },
+        {
+          "name": "libCheatlessTweaksAllCommands_1.5.0_src.zip",
+          "bytes": "41957",
+          "type": "application/zip"
+        },
+        {
+          "name": "ConnectedOutlines_1.6.3_SOURCE.zip",
+          "bytes": "48590",
+          "type": "application/zip"
+        },
+        {
+          "name": "libDoubledDoors_1.2.3_Source.zip",
+          "bytes": "1736094",
+          "type": "application/zip"
+        },
+        {
+          "name": "connected-textures-source.zip",
+          "bytes": "69085",
+          "type": "application/zip"
+        },
+        {
+          "name": "libForceGraphics_2.0.5_src.zip",
+          "bytes": "3960574",
+          "type": "application/zip"
+        }
+      ]
+    },
+    {
+      "folder": "Sources/Latest sources",
+      "files": [
+        {
+          "name": "sources feed for ai.zip",
+          "bytes": "273355",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.7.2-source-update-from-0.7.1.zip",
+          "bytes": "5098920",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.7-native-fixes-source-update.zip",
+          "bytes": "44236",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.6-hud-source-update.zip",
+          "bytes": "20937",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaClient-0.6.5-source-update.zip",
+          "bytes": "591940",
+          "type": "application/zip"
+        },
+        {
+          "name": "CrosmaPreloader-1.2.0-src.zip",
+          "bytes": "166427",
+          "type": "application/zip"
+        }
+      ]
+    }
+  ]
+}
